@@ -1,1 +1,1 @@
-[Followed coding standard.](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/)
+[Selected coding standard.](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/php/)
