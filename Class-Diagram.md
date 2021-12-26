@@ -1,1 +1,1 @@
-![](https://github.com/pranto-mr9/Hotel-Booking-Management-System/blob/main/wiki_images/Class%20Diagram%20CSE%20327%20Projrct.jpg)
+![](https://github.com/pranto-mr9/Hotel-Booking-Management-System/blob/main/wiki_images/Class%20Diagram.2.png)
