@@ -1,5 +1,3 @@
-# Meeting Agenda
-
 Date/Location: 15-Dec-2021, Google Meet
 
 # Information Updates/Reminders
