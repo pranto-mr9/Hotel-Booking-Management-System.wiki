@@ -1,10 +1,8 @@
-Meeting Agenda
-
 Date/Location: 28-November-2021 at 08:00pm in Google Meet
 
 Information Updates/Reminders
 =============================
-* The next 1 weeks, we are going to work on a used case diagram, use case details and UI draft.
+* The next 1 week, we are going to work on a used case diagram, use case details, and UI draft.
 
 Decisions Needed
 ================
@@ -13,7 +11,7 @@ Decisions Needed
 
 General Items
 =============
-* Allocate two members to create Use case diagram.
+* Allocate two members to create a Use case diagram.
 * Allocate two/three members to complete the use case details.
 * Each member should come up with their UI (User Interface) draft.
-* Allocate one/two member to design homepage UI (User Interface) draft.
+* Allocate one/two members to design homepage UI (User Interface) draft.
