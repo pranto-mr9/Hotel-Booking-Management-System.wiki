@@ -96,4 +96,90 @@ The operating environment for the Hotel Booking Management System is as listed b
 * Database: SQLite.
 * Platform: PHP, MYSQL.
 
+### 2.4 Constraints
 
+*  We have to develop the application in PHP language.
+*  The developed system must work in the client’s operating environment, which is Windows.
+*  We have to finish the project within 4 months.
+
+### 2.5 Assumptions
+
+*  Users can read and write English.
+*  Users have devices that support internet service.
+*  Users have internet connections.
+*  Users are familiar with web browsing and can interact with websites.
+
+# Chapter 3
+
+## Requirements
+
+### 3.1 Functional Requirements
+
+1. As a user  
+**Make Reservations.**
+
+*  User has to answer some questions in "YES/NO" format regarding Reservation.
+*  If the condition match, the User provides their details (Number of children, Number of adults, check-in date, check-out date, status, Number of nights).
+
+2. As a user  
+**Login in or sign up into the system.**
+
+*  User has to put guest's name, age, NID number/Passport number/Birth Certificate number, contact number, email id, and house address.
+*  User will get an email and mobile text.
+
+3. As a user  
+**Search Room**
+
+*  User has many options to select the best room for himself.
+*  User sees a lot of categories of rooms.
+
+4. As a user  
+**Comment or rating on hotel service.**
+
+* If the user is happy with services or if the user is not happy with services. Then users comment and also rating about their services.
+
+5. As a user/ emergency services/ as a stuff  
+**Get emergency services (illness, accident).**
+
+*  User just clicks on the emergency button. The system automatically notifies management.
+*  If gust outside form hotel, happened something bad with gust. Then hotel management tracks their location.
+*  User has to select which service he/she needed (ambulance/oxygen).
+*  User can view ambulance or oxygen service details.
+*  User can call to reserve an ambulance service or oxygen service.
+
+6. As a user  
+**Room Service/Restaurant**
+
+*  Create order, modify orders, view order, cancel an order, generate meal bill
+
+7. As a user  
+**Add Payment**
+
+* If user wants to pay with the system .user will defiantly do with our system.
+
+### 3.2 Non Functional Requirements
+
+**Performance Requirements:**  
+
+*  The system must not accumulate high numbers of users without any fault.
+*  Response to any kind of interaction must take no longer than 5 seconds to appear on the screen.
+
+**Security Requirements:**  
+
+*  The system will use a secure database.
+*  Normal users can just read or write information but they cannot edit or modify existing information.
+
+**Error Handling:**
+
+*  OS must handle expected or non-expected errors in ways that prevent loss in information and long downtime period.
+
+**Safety Requirements:**
+* System use must not cause any harm to human users.
+
+# Appendix A
+
+## Glossary
+
+SRS: A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction. 
+
+NID: The National Identity Card (NID) is a compulsory identity document issued to every Bangladeshi citizen upon turning 18 years of age. The NID is a government-issued photo ID just like the Bangladeshi Driver’s license, which is also a bio-metric, microchip embedded, smart identity card. The NID is required by Bangladeshi citizens for multiple essential public services, such as obtaining utility connections, as well as private services, such as opening bank accounts, in Bangladesh.
