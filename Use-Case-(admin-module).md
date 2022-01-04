@@ -3,13 +3,13 @@ Title: Sign in
 Actor: User 
 Scenario:
 	
-•	In the section user will be able to log in with an individual account.
-•	The System prompts the user for a username and password or register new account 
-•	The user enters hi/her username and password.
-•	The system validates the entered username and password, making sure that the entered username is valid in the system and that the required 
+•In the section user will be able to log in with an individual account.
+•The System prompts the user for a username and password or register new account 
+•The user enters hi/her username and password.
+•The system validates the entered username and password, making sure that the entered username is valid in the system and that the required 
         password is entered for the required username.
-•	The user is signed in and return to the homepage as Logged in User.
-•	The use case ends.
+•The user is signed in and return to the homepage as Logged in User.
+•The use case ends.
 
 Exception:
 •	User Fails Authentication.
