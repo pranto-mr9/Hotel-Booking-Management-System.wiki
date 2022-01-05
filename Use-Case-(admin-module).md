@@ -7,7 +7,7 @@ Scenario:
 	
 * In the section user will be able to log in with an individual account.
 * The System prompts the user for a username and password or register new account 
-* The user enters hi/her username and password.
+* The user enters his/her username and password.
 * The system validates the entered username and password, making sure that the entered username is valid in the system and that the required 
         password is entered for the required username.
 * The user is signed in and return to the homepage as Logged in User.
@@ -76,7 +76,9 @@ Post condition:
 * Users must be registered for adding rooms.
 
 Title: Manage room Category (delete)
- Actor: Admin
+ 
+Actor: Admin
+
  Scenario:
 * Admin can manage rooms.
 * Add rooms.
@@ -97,7 +99,9 @@ Post condition:
 * Users must be registered for managing rooms.
 
 Title: Add Facility
+
  Actor: Admin
+
 
  Scenario:
 * In this section admin will be able to add all the required facilities.
@@ -119,7 +123,9 @@ Post condition:
 * Users must be registered.
 
 Title: Manage Facilities
+
  Actor: Admin
+
  Scenario:
 * In this section, users will manage all the facilities available.
 * Be able to add or delete facilities according to the availability.
