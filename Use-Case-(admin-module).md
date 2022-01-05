@@ -3,36 +3,38 @@ Title: Sign in
 Actor: User 
 Scenario:
 	
-* * •In the section user will be able to log in with an individual account.
-* * •The System prompts the user for a username and password or register new account 
-* * •The user enters hi/her username and password.
-* * •The system validates the entered username and password, making sure that the entered username is valid in the system and that the required 
-* *         password is entered for the required username.
-* * •The user is signed in and return to the homepage as Logged in User.
-* * •The use case ends.
+* In the section user will be able to log in with an individual account.
+* The System prompts the user for a username and password or register new account 
+* The user enters hi/her username and password.
+* The system validates the entered username and password, making sure that the entered username is valid in the system and that the required 
+        password is entered for the required username.
+* The user is signed in and return to the homepage as Logged in User.
+* The use case ends.
 
-* Exception:
-* •	User Fails Authentication.
-* •	The system describes the reason why the User failed authentication.
-* •	The system presents the user with suggestions for changes necessary to allow the User to pass authentication.
-* •	The system prompts the User to re-enter the valid information.
-* •	The Basic Flow continues where the User enters new information.
-* Pre condition:
-* •	Users can write and read in English.
-* •	Users must have internet connection.
-* •	Users must be familiar with web browsing and can interact with website.
-* Post condition:
-* •	Successful: The user is authenticates and the system displays a home page based on the user type.
-* •	Unsuccessful: User is unable to log in for one or more reasons.
-* •	Exception: none.
+Exception:
+* User Fails Authentication.
+* The system describes the reason why the User failed authentication.
+* The system presents the user with suggestions for changes necessary to allow the User to pass authentication.
+* The system prompts the User to re-enter the valid information.
+* The Basic Flow continues where the User enters new information.
 
-* Title: Home Page
-* Actor: Admin
-* Scenario:
-* •	In this section, admin can briefly view the total new booking.
-* •	Approved bookings
-* •	Cancelled bookings
-* •	Total registered users and total read enquires and total unread enquires.
+Pre condition:
+* Users can write and read in English.
+* Users must have internet connection.
+* Users must be familiar with web browsing and can interact with website.
+
+Post condition:
+* Successful: The user is authenticates and the system displays a home page based on the user type.
+* Unsuccessful: User is unable to log in for one or more reasons.
+* Exception: none.
+
+Title: Home Page
+Actor: Admin
+Scenario:
+* In this section, admin can briefly view the total new booking.
+* Approved bookings
+* Cancelled bookings
+* Total registered users and total read enquires and total unread enquires.
 * Exception:
 * •	Admin must be able to see the current updates in order not to miss out any updates.
 * •	User input error
