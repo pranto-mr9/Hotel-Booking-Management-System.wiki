@@ -1,6 +1,8 @@
 Admin module:
 Title: Sign in
-Actor: User 
+
+Actor: User
+ 
 Scenario:
 	
 * In the section user will be able to log in with an individual account.
