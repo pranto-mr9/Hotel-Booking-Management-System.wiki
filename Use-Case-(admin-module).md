@@ -31,7 +31,9 @@ Post condition:
 * Exception: none.
 
 Title: Home Page
+
 Actor: Admin
+
 Scenario:
 * In this section, admin can briefly view the total new booking.
 * Approved bookings
